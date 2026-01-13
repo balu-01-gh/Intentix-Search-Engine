@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Machine Learning Basics",
+    "content": "Machine learning enables systems to learn from data."
+  },
+  {
+    "id": 2,
+    "title": "Deep Learning Overview",
+    "content": "Deep learning is a subset of machine learning using neural networks."
+  },
+  {
+    "id": 3,
+    "title": "Compiler Design",
+    "content": "Compiler design involves lexical analysis and parsing."
+  }
+]
